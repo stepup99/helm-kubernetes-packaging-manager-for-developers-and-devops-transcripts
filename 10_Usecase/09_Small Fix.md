@@ -1,0 +1,1 @@
+One small correction in the values Dot yaml before we go ahead and release the chart is under the my sql values. wherever we are passing my sql values in the values yaml under primary, I should have had a service element under service. We have a service type under Nodport, so that's the only change.

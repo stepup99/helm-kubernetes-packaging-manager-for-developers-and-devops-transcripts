@@ -1,0 +1,1 @@
+If you want to quickly review the topics by going through the slides used in the course, you can download them by going to the resources section of this particular lecture. They will how keynote for your Mac as well as Dot PPTs if you are on Windows.

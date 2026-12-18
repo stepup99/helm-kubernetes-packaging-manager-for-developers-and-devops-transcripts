@@ -1,0 +1,1 @@
+As an assignment, I want you to go check where the range construct is used in these yaml files under the template folder and how it is being used for what purpose.
